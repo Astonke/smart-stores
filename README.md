@@ -1,20 +1,7 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+#set gemini api key in /php/config.php
 
-# Run and deploy your AI Studio app
+#if you are self hosting test with
+php -S localhost:4545 #at root of project
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/0c82cb54-c4fe-4ff1-bdfd-e2895e1f5f75
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+#uniqueness of the tool that its easy to enter data for materials and remove them in record card
+#image tool and audio translation embedded to assist with huge and fast data collections
