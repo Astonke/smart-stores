@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .bento-card {
+    background-color: #ffffff;
+    border: 2px solid #1a1a1a;
+    box-shadow: 4px 4px 0px 0px #1a1a1a;
+    border-radius: 0.75rem;
+  }
+  .bento-card-flat {
+    background-color: #ffffff;
+    border: 2px solid #1a1a1a;
+    border-radius: 0.75rem;
+  }
+  .bento-card-dark {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    border: 2px solid #1a1a1a;
+    box-shadow: 4px 4px 0px 0px #1a1a1a;
+    border-radius: 0.75rem;
+  }
+  .bento-btn {
+    border: 2px solid #1a1a1a;
+    box-shadow: 2px 2px 0px 0px #1a1a1a;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    transition: all 0.15s ease;
+  }
+  .bento-btn:hover {
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0px 0px #1a1a1a;
+  }
+  .bento-btn:active {
+    transform: translate(1px, 1px);
+    box-shadow: 1px 1px 0px 0px #1a1a1a;
+  }
+}

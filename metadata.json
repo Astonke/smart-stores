@@ -1,0 +1,6 @@
+{
+  "name": "SmartStore AI",
+  "description": "Smart inventory management suite with AI image scanning, voice stock intake, multi-stage matching engine, stock ledger cards, and transactional JSON engine.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
